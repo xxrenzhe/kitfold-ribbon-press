@@ -1,0 +1,26 @@
+{
+ "name": "Ribbon Press",
+ "mode": "light",
+ "summary": "Warm near-white paper, Newsreader headings, quiet gray-brown Inter text, near-black pill buttons and 1px lines. The picture of the product stands on a blush field and is drawn in plum, berry, rose and white; the closing is dark plum.",
+ "fits": [
+  "software that companies pay for every month",
+  "tools with lists, tables, processes or an API to show",
+  "software that replaces a spreadsheet or an older tool",
+  "products that want to look calm, exact and trustworthy"
+ ],
+ "notFor": [
+  "shops and catalogs",
+  "consumer apps that live from photographs",
+  "sites that need a dark mode"
+ ],
+ "rules": [
+  "The home Hero has the words at the left and the picture at the right, on a blush field that runs to the edge of the screen. The picture may be about as high as it is wide (a viewBox near 600 by 560).",
+  "Put CtaBand last in main: the footer then joins the plum ground by itself.",
+  "On every other page use Hero with size \"page\". Directly before Pricing it is centered by itself.",
+  "Do not make headings larger. The order comes from the typeface, the color and the space.",
+  "Raspberry (accent) marks small things only: a tick, a dot, the slider. Never use it for a button, a ground or long text. Outside the picture there are no colored fields.",
+  "One primary button in a group; the other is secondary.",
+  "Cards of Features hold a picture or a quiet line drawing that comes by itself. Do not add icons, badges or shadows to them.",
+  "Compare on the same page as Pricing marks the column of the chosen plan by itself; keep the plans in the same order in both."
+ ]
+}

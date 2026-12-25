@@ -1,0 +1,11 @@
+/* Tailwind only knows the values of the style: bg-surface, text-text-2, rounded-card, p-4 … bg-blue-500 or rounded-lg do not exist. */
+@theme inline{
+--color-*:initial;--radius-*:initial;--text-*:initial;--font-*:initial;--shadow-*:initial;
+--color-page:var(--kf-page);--color-page-low:var(--kf-page-low);--color-surface:var(--kf-surface);--color-surface-2:var(--kf-surface-2);--color-raised:var(--kf-raised);
+--color-text:var(--kf-text);--color-text-2:var(--kf-text-2);--color-text-3:var(--kf-text-3);--color-line:var(--kf-line);--color-line-strong:var(--kf-line-strong);
+--color-accent:var(--kf-accent);--color-on-accent:var(--kf-on-accent);--color-accent-text:var(--kf-accent-text);--color-accent-soft:var(--kf-accent-soft);
+--color-good:var(--kf-good);--color-warn:var(--kf-warn);--color-bad:var(--kf-bad);--color-band:var(--kf-band);--color-on-band:var(--kf-on-band);--color-code:var(--kf-code);--color-on-code:var(--kf-on-code);--color-art-ground:var(--kf-art-ground);--color-art-ink:var(--kf-art-ink);--color-art-paper:var(--kf-art-paper);--color-art-1:var(--kf-art-1);--color-art-2:var(--kf-art-2);--color-art-3:var(--kf-art-3);--color-art-4:var(--kf-art-4);--color-art-soft:var(--kf-art-soft);--color-transparent:transparent;--color-current:currentColor;
+--radius-control:var(--kf-r-control);--radius-card:var(--kf-r-card);--radius-window:var(--kf-r-window);--radius-chip:var(--kf-r-chip);--radius-pill:var(--kf-r-pill);
+--text-hero:var(--kf-size-hero);--text-h1:var(--kf-size-h1);--text-h2:var(--kf-size-h2);--text-h3:var(--kf-size-h3);--text-lead:var(--kf-size-lead);--text-body:var(--kf-size-body);--text-small:var(--kf-size-small);--text-tiny:var(--kf-size-tiny);
+--font-head:var(--kf-font-head);--font-text:var(--kf-font-text);--font-mono:var(--kf-font-mono);
+--shadow-card:var(--kf-shadow-card);--shadow-window:var(--kf-shadow-window)}

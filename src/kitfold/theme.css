@@ -1,0 +1,67 @@
+@import "@fontsource-variable/newsreader/opsz.css";
+@import "@fontsource-variable/newsreader/opsz-italic.css";
+@import "@fontsource-variable/inter/wght.css";
+@import "@fontsource-variable/jetbrains-mono/wght.css";
+/* Ribbon Press: warm paper, a book serif, near-black pills and one striped ribbon. Light only.
+   This is the only file with raw values. Change a value here and every block follows. */
+:root{color-scheme:light;
+/* paper and ink */
+--kf-page:#FDFDFC;--kf-page-low:#F9F9F8;--kf-surface:#FDFDFC;--kf-surface-2:#F1F0EF;--kf-raised:#FFFFFF;
+--kf-text:#21201C;--kf-text-2:#63635E;--kf-text-3:#72716B;
+--kf-line:#E9E8E6;--kf-line-strong:#CFCECA;
+/* raspberry, for small marks only */
+--kf-accent:#D6246E;--kf-accent-hover:#BD1B5E;--kf-on-accent:#FFFFFF;--kf-accent-text:#A81C55;--kf-accent-soft:#FDEFF4;
+--kf-button:#21201C;--kf-button-hover:#35342F;--kf-on-button:#FDFDFC;
+--kf-good:#2C7A55;--kf-good-soft:#EAF4EE;--kf-warn:#A9560B;--kf-warn-soft:#FBF1E6;--kf-bad:#B3261E;--kf-bad-soft:#FCEEEC;
+/* the plum closing */
+--kf-band:#4A1533;--kf-on-band:#FDF1F3;--kf-on-band-2:#D9C2CC;
+--kf-focus:#21201C;--kf-scrim:rgba(33,32,28,.28);--kf-code:#FDFDFC;--kf-on-code:#21201C;
+/* own names: the ribbon from blush to berry (the fourth stripe is --kf-band), lines of cards, hover of gray grounds */
+--kf-x-ribbon-1:#F8B7A6;--kf-x-ribbon-2:#E8607A;--kf-x-ribbon-3:#A82358;
+/* what a picture of the product is drawn with: the colors of the ribbon as flat fields */
+--kf-art-ground:#FAD3C7;--kf-art-ink:#4A1533;--kf-art-paper:#FFFFFF;--kf-art-1:#4A1533;--kf-art-2:#A82358;--kf-art-3:#E8607A;--kf-art-4:#F8B7A6;--kf-art-soft:#FDEBE5;
+--kf-x-line-card:#DAD9D6;--kf-x-hover:#E9E8E6;--kf-x-wash:rgba(214,36,110,.05);--kf-x-fill:#E280A8;
+--kf-x-band-line:#7C5168;--kf-x-band-hover:#6A3A54;--kf-x-band-button-hover:#FFFFFF;
+--kf-x-ground:linear-gradient(180deg,#FDFDFC 0%,#F9F9F8 100%);
+--kf-x-panel:linear-gradient(180deg,#F1F0EF 0%,#F9F9F8 100%);
+--kf-x-dots:radial-gradient(circle,rgba(99,99,94,.24) 1px,transparent 1px);
+/* type */
+--kf-font-head:"Newsreader Variable",Georgia,"Times New Roman",serif;
+--kf-font-text:"Inter Variable",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+--kf-font-mono:"JetBrains Mono Variable",ui-monospace,Menlo,Consolas,monospace;
+--kf-weight-head:500;--kf-weight-strong:600;--kf-track-head:-.02em;
+--kf-size-hero:clamp(36px,10.6vw,44px);--kf-size-h1:36px;--kf-size-h2:30px;--kf-size-h3:25px;--kf-size-lead:20px;--kf-size-body:17px;--kf-size-small:14px;--kf-size-tiny:12px;
+--kf-lh-head:1.1;--kf-lh-text:1.5;
+--kf-x-size-band:34px;--kf-x-size-open:clamp(42px,12.3vw,52px);--kf-x-size-card:18px;--kf-x-size-text:15px;--kf-x-size-note:13px;--kf-x-size-brand:23px;--kf-x-size-figure:36px;--kf-x-size-price:36px;--kf-x-size-fact:26px;--kf-x-size-code:13px;
+--kf-x-track:-.02em;--kf-x-track-caps:.08em;--kf-x-lh-lead:1.4;--kf-x-lh-code:1.75;
+/* space */
+--kf-s-1:4px;--kf-s-2:8px;--kf-s-3:12px;--kf-s-4:16px;--kf-s-5:24px;--kf-s-6:32px;--kf-s-7:48px;--kf-s-8:72px;
+--kf-section:56px;--kf-wrap:1248px;--kf-gutter:24px;--kf-header:64px;
+--kf-x-part:72px;--kf-x-home-wrap:1120px;--kf-x-stripe:22px;--kf-x-turn:170px;--kf-x-fillet:54px;--kf-x-end:60px;
+/* corners: 8 for fields and tabs, 14 for cards, 16 for windows, 5 for small marks, 24 for the price panel */
+--kf-r-control:8px;--kf-r-card:14px;--kf-r-window:16px;--kf-r-chip:5px;--kf-r-pill:999px;--kf-x-r-row:12px;--kf-x-r-panel:24px;
+/* depth: only windows and menus float */
+--kf-shadow-control:0 2px 3px rgba(28,25,23,.04),0 8px 18px -8px rgba(28,25,23,.16);
+--kf-shadow-card:0 2px 6px rgba(28,25,23,.055);
+--kf-shadow-window:0 1px 2px rgba(0,0,0,.024),0 18px 44px rgba(0,0,0,.055);
+--kf-shadow-menu:0 4px 12px rgba(28,25,23,.09),0 24px 60px rgba(28,25,23,.12);
+--kf-x-shadow-chip:0 1px 2px rgba(0,0,0,.04);
+--kf-x-shadow-button-hover:0 3px 5px rgba(28,25,23,.06),0 12px 22px -8px rgba(28,25,23,.24);
+--kf-x-shadow-band-button:0 8px 18px -8px rgba(0,0,0,.5);
+/* motion */
+--kf-fast:180ms;--kf-slow:320ms;--kf-ease:cubic-bezier(.23,1,.32,1);--kf-x-press:160ms;--kf-x-draw:900ms;
+/* line drawings used as masks: arrow, back and forward, tick, and six quiet marks for cards, all folds of a ribbon */
+--kf-x-i-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 8h10M9 4l4 4-4 4'/%3E%3C/svg%3E");
+--kf-x-i-back:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 16' fill='none' stroke='%23000' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M13 8H3M7 4L3 8l4 4M27 8h10M33 4l4 4-4 4'/%3E%3C/svg%3E");
+--kf-x-i-tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 8.5l3 3 6-7'/%3E%3C/svg%3E");
+--kf-x-sheet:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' preserveAspectRatio='xMidYMid slice' fill='none' stroke='%23CFCECA' stroke-width='1.2'%3E%3Cpath d='M84 -200V150A100 100 0 0 0 184 250H416A36 36 0 0 1 452 286V600M100 -200V150A84 84 0 0 0 184 234H416A52 52 0 0 1 468 286V600M116 -200V150A68 68 0 0 0 184 218H416A68 68 0 0 1 484 286V600M132 -200V150A52 52 0 0 0 184 202H416A84 84 0 0 1 500 286V600M148 -200V150A36 36 0 0 0 184 186H416A100 100 0 0 1 516 286V600'/%3E%3C/svg%3E");
+--kf-x-mark-1:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 3v12a10 10 0 0 0 10 10h11M9 3v12a5 5 0 0 0 5 5h11M14 3v12h11'/%3E%3C/svg%3E");
+--kf-x-mark-2:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 25V13a10 10 0 0 1 20 0v12M9 25V13a5 5 0 0 1 10 0v12M14 25V13'/%3E%3C/svg%3E");
+--kf-x-mark-3:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 4h8a8 8 0 0 1 8 8v0a2 2 0 0 0 2 2h4M3 9h8a3 3 0 0 1 3 3v0a7 7 0 0 0 7 7h4M3 14h6a10 10 0 0 0 10 10h6'/%3E%3C/svg%3E");
+--kf-x-mark-4:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='14' cy='14' r='11'/%3E%3Ccircle cx='14' cy='14' r='6.5'/%3E%3Cpath d='M14 3h11M14 7.500h11'/%3E%3Ccircle cx='14' cy='14' r='2'/%3E%3C/svg%3E");
+--kf-x-mark-5:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 6h22v5H3zM3 17h22v5H3zM8 11l5 6M15 11l5 6'/%3E%3C/svg%3E");
+--kf-x-mark-6:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 25V14A11 11 0 0 1 14 3h11M8 25V14a6 6 0 0 1 6-6h11M13 25V14a1 1 0 0 1 1-1h11'/%3E%3C/svg%3E");
+}
+@media(min-width:721px){:root{--kf-x-size-open:clamp(56px,5vw,72px);--kf-size-h1:40px;--kf-size-body:16.8px;--kf-lh-text:1.7;--kf-x-size-band:44px;--kf-x-size-figure:44px;--kf-x-size-fact:30px;--kf-x-size-code:14.5px;--kf-gutter:40px;--kf-section:72px;--kf-x-part:80px}}
+/* from here on the ribbon has room: four stripes of 22 and 8 of air before the content */
+@media(min-width:1101px){:root{--kf-gutter:96px;--kf-header:60px;--kf-x-part:92px}}

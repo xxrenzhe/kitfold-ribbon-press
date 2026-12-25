@@ -1,0 +1,213 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "kitfold",
+  "homepage": "https://kitfold.dev",
+  "items": [
+    {
+      "name": "ribbon-press",
+      "type": "registry:base",
+      "extends": "none",
+      "title": "Ribbon Press",
+      "description": "Warm near-white paper, Newsreader headings, quiet gray-brown Inter text, near-black pill buttons and 1px lines. The picture of the product stands on a blush field and is drawn in plum, berry, rose and white; the closing is dark plum.",
+      "config": {
+        "style": "base-nova",
+        "iconLibrary": "lucide",
+        "tailwind": {
+          "baseColor": "neutral"
+        }
+      },
+      "dependencies": [
+        "@base-ui/react",
+        "react-router-dom",
+        "class-variance-authority",
+        "@fontsource-variable/newsreader",
+        "@fontsource-variable/inter",
+        "@fontsource-variable/jetbrains-mono"
+      ],
+      "css": {
+        "@import \"./kitfold/theme.css\"": {},
+        "@import \"./kitfold/base.css\" layer(base)": {},
+        "@import \"./kitfold/skin.css\" layer(components)": {},
+        "@import \"./kitfold/tailwind.css\"": {}
+      },
+      "docs": "Ribbon Press is in src/kitfold. Start with: npm run dev. Then tell your agent what the site is for, and to read src/kitfold/GUIDE.md first.",
+      "files": [
+        {
+          "path": "src/kitfold/base.css",
+          "type": "registry:file",
+          "target": "src/kitfold/base.css"
+        },
+        {
+          "path": "src/kitfold/blocks/compare.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/blocks/compare.tsx"
+        },
+        {
+          "path": "src/kitfold/blocks/cta-band.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/blocks/cta-band.tsx"
+        },
+        {
+          "path": "src/kitfold/blocks/faq.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/blocks/faq.tsx"
+        },
+        {
+          "path": "src/kitfold/blocks/features.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/blocks/features.tsx"
+        },
+        {
+          "path": "src/kitfold/blocks/hero.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/blocks/hero.tsx"
+        },
+        {
+          "path": "src/kitfold/blocks/pricing.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/blocks/pricing.tsx"
+        },
+        {
+          "path": "src/kitfold/blocks/product-window.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/blocks/product-window.tsx"
+        },
+        {
+          "path": "src/kitfold/blocks/signup.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/blocks/signup.tsx"
+        },
+        {
+          "path": "src/kitfold/blocks/site-footer.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/blocks/site-footer.tsx"
+        },
+        {
+          "path": "src/kitfold/blocks/site-header.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/blocks/site-header.tsx"
+        },
+        {
+          "path": "src/kitfold/skeleton.ts",
+          "type": "registry:file",
+          "target": "src/kitfold/skeleton.ts"
+        },
+        {
+          "path": "src/kitfold/plan.ts",
+          "type": "registry:file",
+          "target": "src/kitfold/plan.ts"
+        },
+        {
+          "path": "src/kitfold/tailwind.css",
+          "type": "registry:file",
+          "target": "src/kitfold/tailwind.css"
+        },
+        {
+          "path": "src/kitfold/types.ts",
+          "type": "registry:file",
+          "target": "src/kitfold/types.ts"
+        },
+        {
+          "path": "src/kitfold/ui/accordion.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/ui/accordion.tsx"
+        },
+        {
+          "path": "src/kitfold/ui/field.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/ui/field.tsx"
+        },
+        {
+          "path": "src/kitfold/ui/flyout.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/ui/flyout.tsx"
+        },
+        {
+          "path": "src/kitfold/ui/link.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/ui/link.tsx"
+        },
+        {
+          "path": "src/kitfold/ui/segmented.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/ui/segmented.tsx"
+        },
+        {
+          "path": "src/kitfold/ui/sheet.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/ui/sheet.tsx"
+        },
+        {
+          "path": "src/kitfold/ui/slider.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/ui/slider.tsx"
+        },
+        {
+          "path": "src/kitfold/ui/tabs.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/ui/tabs.tsx"
+        },
+        {
+          "path": "src/kitfold/ui/toast.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/ui/toast.tsx"
+        },
+        {
+          "path": "src/kitfold/LICENSE",
+          "type": "registry:file",
+          "target": "src/kitfold/LICENSE"
+        },
+        {
+          "path": "src/kitfold/art.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/art.tsx"
+        },
+        {
+          "path": "src/kitfold/index.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/index.tsx"
+        },
+        {
+          "path": "src/kitfold/skin.css",
+          "type": "registry:file",
+          "target": "src/kitfold/skin.css"
+        },
+        {
+          "path": "src/kitfold/style.json",
+          "type": "registry:file",
+          "target": "src/kitfold/style.json"
+        },
+        {
+          "path": "src/kitfold/theme.css",
+          "type": "registry:file",
+          "target": "src/kitfold/theme.css"
+        },
+        {
+          "path": "src/kitfold/installed.json",
+          "type": "registry:file",
+          "target": "src/kitfold/installed.json"
+        },
+        {
+          "path": "src/kitfold/check.mjs",
+          "type": "registry:file",
+          "target": "src/kitfold/check.mjs"
+        },
+        {
+          "path": "src/kitfold/GUIDE.md",
+          "type": "registry:file",
+          "target": "src/kitfold/GUIDE.md"
+        },
+        {
+          "path": "src/kitfold/start.tsx",
+          "type": "registry:file",
+          "target": "src/kitfold/start.tsx"
+        },
+        {
+          "path": "src/App.tsx",
+          "type": "registry:file",
+          "target": "src/App.tsx"
+        }
+      ]
+    }
+  ]
+}
